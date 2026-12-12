@@ -3,7 +3,7 @@
 
 package:
   name: r-dparser
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9a9ea3d0f350a5b2a581e135d5d1e753a8c58e120287f9b8d2e7c481010d2325
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
